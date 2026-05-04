@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: musing-leakey-c127c7de87-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: musing-leakey-c127c7de87
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
